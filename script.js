@@ -6,7 +6,7 @@ fetch("footer.html")
     .then(response => response.text())
     .then(data => {
         document.getElementById("footer").innerHTML = data;
-        document.getElementById("year").textContent = new Date().getFullYear();
+        document.getElementById("lifeSpan").textContent = "Sep 2026 – " + new Date().toLocaleString("en-US", { month: "short", year: "numeric" });
     });
 
 /* =====================================================
